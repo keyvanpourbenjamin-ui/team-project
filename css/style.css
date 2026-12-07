@@ -1,2 +1,6 @@
 @import "tailwindcss";
 @import "./normalization&active.css";
+.active{
+    visibility: visible;
+    opacity: 1;
+}
