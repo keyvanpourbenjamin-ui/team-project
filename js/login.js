@@ -1,12 +1,12 @@
 'use strict'
 const btn = document.querySelector("button");
 const form = document.querySelector("form");
-const inppass = document.querySelector("passInp");
-const inpuser = document.querySelector("userInp");
+const inppass = document.querySelector(".passInp");
+const inpuser = document.querySelector(".userInp");
 
 
-
-(async () => {
+form.addEventListener("submit",async (e) => {
+  e.preventDefault(); 
   try {
     const res = await fetch("https://dummyjson.com/auth/login", {
       method: "POST",
@@ -20,8 +20,8 @@ const inpuser = document.querySelector("userInp");
     });
   } catch (error) {
     console.log(error);
-  }
+  }})
 //   const data = await res.json();
 //   targetText.value = data?.trans;
 
-})();
+
