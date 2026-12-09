@@ -1,6 +1,11 @@
 @import "tailwindcss";
 @import "./normalization&active.css";
-.active{
-    visibility: visible;
-    opacity: 1;
+html {
+  overflow-x: hidden;
+  height: 1000px;
+  background-color: #0e0d29;
+}
+.active {
+  visibility: visible;
+  opacity: 1;
 }

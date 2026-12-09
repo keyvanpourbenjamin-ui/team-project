@@ -1,30 +1,71 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-<link rel="stylesheet" href="css/style.css">
-<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
     <title>Document</title>
-</head>
-<body>
+  </head>
+  <body>
     <header>
-         <nav class="fixed top-0 left-0 right-0 h-[80px] bg-black px-[5%] flex items-center justify-between z-[1001]">
-            <h1 class="text-3xl font-black text-white transition-all duration-500 relative hover:text-red-500 after:absolute after:content-[''] after:-bottom-[3px] after:w-[8px] ">I3CENTER</h1>
-            <ul class="flex gap-5">
-<li><a href="../index.html" class="text-xl text-blue-700 font-semibold">home</a></li>
-<li><a href="../pages/login.html" class="text-xl text-blue-700 font-semibold">login</a></li>
-<li><a href="../pages/products.html" class="text-xl text-blue-700 font-semibold">product</a></li>
-<li><a href="../pages/todolist.html" class="text-xl text-blue-700 font-semibold">to do list</a></li>
-            </ul>
-        </nav>
+      <nav
+        class="fixed top-0 left-0 right-0 h-[80px] bg-black px-[5%] flex items-center justify-between z-[1001]"
+      >
+        <h1
+          class="text-3xl font-black text-white transition-all duration-500 relative hover:text-red-500 after:absolute after:content-[''] after:-bottom-[3px] after:w-[8px]"
+        >
+          I3CENTER
+        </h1>
+        <ul class="flex gap-5">
+          <li>
+            <a href="../index.html" class="text-xl text-blue-700 font-semibold"
+              >home<i class="bx bx-home ml-1"></i
+            ></a>
+          </li>
+          <li>
+            <a
+              href="../pages/login.html"
+              class="text-xl text-blue-700 font-semibold"
+              >login<i class="bx bxs-log-in ml-1"></i
+            ></a>
+          </li>
+          <li>
+            <a
+              href="../pages/products.html"
+              class="text-xl text-blue-700 font-semibold"
+              >product<i class="bx bxs-cart ml-1"></i
+            ></a>
+          </li>
+          <li>
+            <a
+              href="../pages/todolist.html"
+              class="text-xl text-blue-700 font-semibold"
+              >to do list<i class="bx bx-list-ol ml-1"></i
+            ></a>
+          </li>
+        </ul>
+      </nav>
     </header>
-    <section >
-        <input type="text" placeholder="type your wish list" required class="mt-[100px] rounded-2xl border-2 border-zinc-950 mx-auto ml-[200px] w-[800px] p-3">
-        <button type="submit" class="border-4 p-3 text-black rounded-2xl font-extrabold bg-green-500">add to wish list</button>
-    </section>
-    <div></div>
+    <form id="wishForm" class="border-b-8 border-black border-double pb-5">
+      <input
+        type="text"
+        placeholder="type your wish list"
+        required
+        class="mt-[120px] rounded-2xl border-4 text-black font-extrabold border-black bg-blue-300 mx-auto ml-[200px] w-[800px] p-3 "
+      />
+      <button
+        type="submit"
+        class="border-4 p-3 text-black font-extrabold rounded-2xl font-extrabold bg-green-500"
+      >
+        add to wish list
+      </button>
+    </form>
+    <ul id="wishList" class="mt-10 mx-20 flex flex-col gap-4 p-4"></ul>
     <script src="../js/todolist.js"></script>
-</body>
+  </body>
 </html>
